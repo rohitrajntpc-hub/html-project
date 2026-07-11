@@ -11,4 +11,4 @@ This is a simple Time Table project created using only HTML.
 
 ## How to Run
 1. Download or clone the project.
-2. Open the `index.html` file in your web browser.
+2. Open the `22.html` file in your web browser.
